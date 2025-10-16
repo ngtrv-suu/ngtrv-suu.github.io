@@ -1,0 +1,114 @@
+/* Font + reset */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #1a3c6d;
+  text-align: center;
+  transition: background 1s ease;
+}
+
+.container {
+  animation: fadeIn 1.5s ease;
+}
+
+/* Pastel blue gradient */
+.home {
+  background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+}
+
+.page2 {
+  background: linear-gradient(135deg, #b2fefa, #0ed2f7);
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.4;
+}
+
+h1 span {
+  color: #004d99;
+  font-weight: 600;
+}
+
+.hint {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #28527a;
+  opacity: 0.8;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body:hover {
+  cursor: pointer;
+}
+/* Page 3 - Story cards */
+.page3 {
+  background: linear-gradient(135deg, #c2f0fc, #a1d4f7);
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffffcc;
+  width: 250px;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.card h2 {
+  color: #004d99;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #28527a;
+  font-size: 0.95rem;
+}
+.page-detail {
+  background: linear-gradient(135deg, #d0f0fd, #a0d4f7);
+}
+
+.page-detail p {
+  font-size: 1.1rem;
+  color: #28527a;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+.page-detail button {
+  margin-top: 30px;
+  background-color: #0059b3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.page-detail button:hover {
+  background-color: #0073e6;
+}
